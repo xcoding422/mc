@@ -1,0 +1,2 @@
+bedrock/cronus-extra.pak filter=lfs diff=lfs merge=lfs -text
+bedrock/cronus.pak filter=lfs diff=lfs merge=lfs -text
